@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <input id="prevCalc" readonly>
+        <input id="display" readonly>
+        <div id="keys">
+            <button id="ac" onclick="clearDisplay()">C</button>
+            <button id="convertNum" onclick="convertNum()"><sup>+</sup>/-</button>
+            <button id="modulo" class="operator" onclick="chooseOperator('%', this)">%</button>
+            <button class="operator" onclick="chooseOperator('/', this)">÷</button>
+            <button onclick="append('7', this)">7</button>
+            <button onclick="append('8', this)">8</button>
+            <button onclick="append('9', this)">9</button>
+            <button class="operator" onclick="chooseOperator('X', this)">X</button>
+            <button onclick="append('4', this)">4</button>
+            <button onclick="append('5', this)">5</button>
+            <button onclick="append('6', this)">6</button>
+            <button class="operator" onclick="chooseOperator('-', this)">-</button>
+            <button onclick="append('1', this)">1</button>
+            <button onclick="append('2', this)">2</button>
+            <button onclick="append('3', this)">3</button>
+            <button class="operator" onclick="chooseOperator('+', this)">+</button>
+            <button id="zero" onclick="append('0', this)">0</button>
+            <button onclick="append('.')">.</button>
+            <button class="operator" onclick="calculate()">=</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
